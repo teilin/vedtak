@@ -2,12 +2,14 @@ import type { SiteData } from '../data';
 import { longDate } from '../format';
 
 export function Sources({ data }: { data: SiteData }) {
-  const metas = [data.sectors, data.population, data.occupations, data.agencies, data.municipal].map((d) => d.meta);
+  const metas = [data.sectors, data.population, data.occupations, data.agencies, data.municipal, data.salaries, data.cpi].map(
+    (d) => d.meta,
+  );
   return (
     <section id="kilder" className="section sources">
       <h2>Kilder og metode</h2>
       <p>
-        Alle tall hentes automatisk fra åpne data og lagres som statiske JSON-filer. Ingenting er anslått av oss, bortsett
+        Tallene hentes automatisk fra åpne data og lagres som statiske JSON-filer. Unntaket er lederlønnssystemet, der vi har skrevet av tallene fra regjeringen.no for hånd. Ingenting er anslått av oss, bortsett
         fra der det står.
       </p>
       <ul>
@@ -25,6 +27,12 @@ export function Sources({ data }: { data: SiteData }) {
           </a>{' '}
           (NLOD 2.0): gjeldende lover og sentrale forskrifter, hentet {longDate(data.lovdata.meta.fetched)}. Brukes til
           antall regler og til å kontrollere hvert sitat i æresgalleriet ord for ord.
+        </li>
+        <li>
+          <a href={data.sls.meta.url} target="_blank" rel="noreferrer">
+            Statens lederlønnssystem
+          </a>
+          : {data.sls.meta.note} Hver årgang lenker til sin egen side i tabellen under «Lederne».
         </li>
         <li>
           {data.lovdata.history.source}: historiske tall i regeltårnet. {data.lovdata.history.note}{' '}

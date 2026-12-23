@@ -146,4 +146,50 @@ await mkdir(OUT, { recursive: true });
   });
 }
 
+// 6. Monthly salary for managers (and comparison groups) by sector, 2015+.
+//    Månedslønn is SSB's full-time-equivalent monthly pay incl. irregular supplements and bonus.
+const SALARY_OCCUPATIONS = ['0-9', '1', '1112', '1120', '1211', '1219', '1222', '1330', '1342', '1345', '2422'];
+{
+  const js = await query('11418', {
+    MaaleMetode: ['02', '01', '11'],
+    Yrke: SALARY_OCCUPATIONS,
+    Sektor: ['6100', '6500', 'A+B+D+E'],
+    Kjonn: ['0'],
+    AvtaltVanlig: ['0'],
+    ContentsCode: ['Manedslonn'],
+    Tid: ['*'],
+  });
+  const years = Object.keys(js.dimension.Tid.category.index);
+  const measure = { '02': 'mean', '01': 'median', '11': 'fte' };
+  const out = {};
+  for (const r of rows(js)) {
+    const key = `${r.Yrke}|${r.Sektor}`;
+    const o = (out[key] ??= {
+      occupation: r.Yrke,
+      occupationLabel: label(js, 'Yrke', r.Yrke),
+      sector: r.Sektor,
+      sectorLabel: label(js, 'Sektor', r.Sektor),
+      mean: {},
+      median: {},
+      fte: {},
+    });
+    o[measure[r.MaaleMetode]][r.Tid] = r.value;
+  }
+  await save('salaries.json', {
+    meta: meta(js, {
+      note: 'Månedslønn (kr), heltidsekvivalenter, begge kjønn, alle ansatte. Inkluderer uregelmessige tillegg og bonus, ikke overtid.',
+    }),
+    years,
+    series: Object.values(out),
+  });
+}
+
+// 7. Consumer price index, annual average, to show pay in real terms.
+{
+  const years = Array.from({ length: 11 }, (_, i) => String(2015 + i));
+  const js = await query('14711', { ContentsCode: ['KpiAar'], Tid: years });
+  const values = Object.fromEntries(rows(js).map((r) => [r.Tid, r.value]));
+  await save('cpi.json', { meta: meta(js, { note: 'Konsumprisindeks, årsgjennomsnitt (2025 = 100).' }), years, values });
+}
+
 console.log('SSB data done.');

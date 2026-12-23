@@ -851,6 +851,78 @@ main {
   box-shadow: 0 6px 16px -8px rgb(0 0 0 / 0.4);
 }
 
+/* ---------- leaders ---------- */
+.sub-head {
+  font-size: 22px;
+  margin: 40px 0 14px;
+}
+.prose {
+  max-width: 720px;
+}
+.dumbbells {
+  --db-scale: 62%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 10px 0;
+}
+.db-row {
+  display: grid;
+  grid-template-columns: minmax(160px, 34%) 1fr;
+  gap: 14px;
+  align-items: center;
+}
+.db-label {
+  font-size: 14px;
+  line-height: 1.3;
+  text-align: right;
+}
+.db-track {
+  position: relative;
+  height: 26px;
+}
+.db-prev,
+.db-now {
+  position: absolute;
+  left: 0;
+  border-radius: 0 4px 4px 0;
+}
+.db-prev {
+  top: 0;
+  height: 26px;
+  border: 1.5px solid var(--ink-2);
+  border-left: none;
+}
+.db-now {
+  top: 6px;
+  height: 14px;
+  background: var(--accent);
+}
+.db-value {
+  position: absolute;
+  top: 4px;
+  font: 12px var(--mono);
+  white-space: nowrap;
+}
+.sw-outline {
+  background: transparent;
+  border: 1.5px solid var(--ink-2);
+}
+.sls-table {
+  background: var(--card);
+  max-width: 820px;
+}
+.sls-table sup {
+  color: var(--stamp);
+  margin-left: 2px;
+}
+.footnotes {
+  font-size: 13px;
+  color: var(--ink-2);
+  max-width: 820px;
+  padding-left: 20px;
+}
+
 /* ---------- tables ---------- */
 .table-wrap {
   overflow-x: auto;
@@ -1001,6 +1073,16 @@ td.down {
     gap: 0;
   }
   .bar-label {
+    text-align: left;
+  }
+  .dumbbells {
+    --db-scale: 40%;
+  }
+  .db-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .db-label {
     text-align: left;
   }
 }

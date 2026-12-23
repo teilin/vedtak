@@ -200,7 +200,7 @@ export function Tower({ data }: { data: SiteData }) {
   return (
     <section id="taarnet" className="section">
       <SectionHead
-        no="1/5"
+        no="1/6"
         title="Regeltårnet"
         kicker="Lover nederst, forskrifter oppå, offentlig ansatte under. Bla for å se årene gå."
       />

@@ -89,6 +89,33 @@ export interface HallOfFame {
   rules: Rule[];
 }
 
+export interface SalarySeries {
+  occupation: string;
+  occupationLabel: string;
+  sector: string;
+  sectorLabel: string;
+  mean: Values;
+  median: Values;
+  fte: Values;
+}
+export interface Salaries {
+  meta: Meta;
+  years: string[];
+  series: SalarySeries[];
+}
+export interface Cpi {
+  meta: Meta;
+  years: string[];
+  values: Values;
+}
+export interface Sls {
+  meta: Meta;
+  years: { year: number; average: number; positions: number; growth: number; url: string; note?: string }[];
+  frontfag: { year: number; growth: number }[];
+  frontfagUrl: string;
+  abolition: { text: string; url: string };
+}
+
 export interface SiteData {
   sectors: Sectors;
   population: Population;
@@ -97,6 +124,9 @@ export interface SiteData {
   municipal: MunicipalFunctions;
   lovdata: Lovdata;
   hof: HallOfFame;
+  salaries: Salaries;
+  cpi: Cpi;
+  sls: Sls;
 }
 
 const files = {
@@ -107,6 +137,9 @@ const files = {
   municipal: 'municipal-functions.json',
   lovdata: 'lovdata.json',
   hof: 'halloffame.json',
+  salaries: 'salaries.json',
+  cpi: 'cpi.json',
+  sls: 'sls.json',
 } as const;
 
 async function loadAll(): Promise<SiteData> {

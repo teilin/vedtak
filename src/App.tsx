@@ -3,6 +3,7 @@ import { Agencies } from './components/Agencies';
 import { HallOfFame } from './components/HallOfFame';
 import { Headcount } from './components/Headcount';
 import { Hero } from './components/Hero';
+import { Leaders } from './components/Leaders';
 import { Occupations } from './components/Occupations';
 import { Sources } from './components/Sources';
 import { Tower } from './components/Tower';
@@ -21,6 +22,7 @@ export function App() {
           <a href="#hall">Æresgalleriet</a>
           <a href="#ansatte">Ansatte</a>
           <a href="#yrker">Yrker</a>
+          <a href="#ledere">Ledere</a>
           <a href="#etater">Etater</a>
           <a href="#kilder">Kilder</a>
         </div>
@@ -36,6 +38,7 @@ export function App() {
             <HallOfFame data={data} />
             <Headcount data={data} />
             <Occupations data={data} />
+            <Leaders data={data} />
             <Agencies data={data} />
             <Sources data={data} />
           </>

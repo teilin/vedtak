@@ -19,12 +19,15 @@ interface Props {
 
 const W = 720;
 const H = 340;
-const M = { t: 16, r: 150, b: 32, l: 48 };
+const BASE_M = { t: 16, b: 32, l: 48 };
 
 export function LineChart({ x, lines, format, yLabel, caption, baseline }: Props) {
   const [hover, setHover] = useState<number | null>(null);
   const [table, setTable] = useState(false);
   const id = useId();
+  // Room on the right for the longest end label (monospace, ~7.3px per character at 12px).
+  const longest = Math.max(...lines.map((l) => `${l.label} ${format(l.values[l.values.length - 1])}`.length));
+  const M = { ...BASE_M, r: Math.min(260, 24 + longest * 7.3) };
 
   const all = lines.flatMap((l) => l.values);
   const lo = Math.floor(Math.min(...all, baseline ?? Infinity) / 5) * 5;
@@ -38,6 +41,9 @@ export function LineChart({ x, lines, format, yLabel, caption, baseline }: Props
     .map((l) => ({ l, y: sy(l.values[l.values.length - 1]) }))
     .sort((a, b) => a.y - b.y);
   for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
+  // Keep the stack inside the plot: push it down if the top label would be clipped.
+  const shift = Math.max(0, M.t + 2 - (ends[0]?.y ?? 0));
+  ends.forEach((e) => (e.y += shift));
 
   const order = [...lines].sort((a, b) => (a.role === 'muted' ? -1 : 0) - (b.role === 'muted' ? -1 : 0));
 

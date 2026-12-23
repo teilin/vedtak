@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "source": "Digitaliserings- og forvaltningsdepartementet (tidligere KMD), regjeringen.no",
+  "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem1/id2353808/",
+  "fetched": "2026-12-23",
+  "curated": true,
+  "note": "Statens lederlønnssystem (SLS): gjennomsnittlig avtalt årslønn og antall stillinger per 31.12. Tallene er skrevet av for hånd fra departementets årlige sider. SLS omfatter departementsråder, ekspedisjonssjefer, ledere av større etater, statsforvaltere og politimestere. Om lag 90–100 toppledere i staten lønnes etter hovedtariffavtalene og er ikke med."
+ },
+ "years": [
+  {
+   "year": 2015,
+   "average": 1239604,
+   "positions": 267,
+   "growth": 2.9,
+   "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem/statens-lederlonnssystem-lonnsutvikling-2015/id2520881/"
+  },
+  {
+   "year": 2016,
+   "average": 1298867,
+   "positions": 248,
+   "growth": 4.8,
+   "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem/statens-lederlonnssystem-lonnsutvikling-i-2016/id2564938/",
+   "note": "Politireformen trakk opp veksten. Uten politidistriktene var veksten 2,8 prosent."
+  },
+  {
+   "year": 2017,
+   "average": 1331018,
+   "positions": 245,
+   "growth": 2.5,
+   "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem/statens-lederlonnssystem-lonnsutvikling-i-2017/id2685183/"
+  },
+  {
+   "year": 2018,
+   "average": 1368839,
+   "positions": 242,
+   "growth": 2.8,
+   "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem/statens-lederlonnssystem-lonnsutvikling-i-2018/id2685193/"
+  },
+  {
+   "year": 2019,
+   "average": 1418609,
+   "positions": 235,
+   "growth": 3.6,
+   "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem/statens-lederlonnssystem-lonnsutvikling-i-20182/id2695724/"
+  },
+  {
+   "year": 2020,
+   "average": 1441787,
+   "positions": 234,
+   "growth": 1.6,
+   "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem/statens-lederlonnssystem-lonnsutvikling-i-2020/id2832865/"
+  },
+  {
+   "year": 2021,
+   "average": 1483934,
+   "positions": 234,
+   "growth": 2.9,
+   "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem/statens-lederlonnssystem-lonnsutvikling-i-20202/id2927768/"
+  },
+  {
+   "year": 2022,
+   "average": 1532257,
+   "positions": 233,
+   "growth": 3.3,
+   "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem/statens-lederlonnssystem-lonnsutvikling-i-2022/id2965498/",
+   "note": "Rapporten for 2023 oppgir 1 534 083 kr for samme dato, uten å forklare forskjellen."
+  },
+  {
+   "year": 2023,
+   "average": 1603384,
+   "positions": 230,
+   "growth": 4.5,
+   "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem/statens-lederlonnssystem-lonnsutvikling-i-2023/id3030380/"
+  },
+  {
+   "year": 2024,
+   "average": 1687858,
+   "positions": 229,
+   "growth": 5.2,
+   "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem/statens-lederlonnssystem-lonnsutvikling-i-20232/id3100687/",
+   "note": "Rapporten sier 229 stillinger, «det samme antallet som året før», men rapporten for 2023 oppgir 230."
+  },
+  {
+   "year": 2025,
+   "average": 1754201,
+   "positions": 230,
+   "growth": 3.9,
+   "url": "https://www.regjeringen.no/no/tema/arbeidsliv/Statlig-arbeidsgiverpolitikk/lonn-og-tariff-i-staten/statens-lederlonnssystem/statens-lederlonnssystem-lonnsutvikling-i-2025/id3168333/",
+   "note": "Veksten ble rettet fra 3,8 til 3,9 prosent 1. desember 2026."
+  }
+ ],
+ "frontfag": [
+  {
+   "year": 2021,
+   "growth": 2.7
+  },
+  {
+   "year": 2022,
+   "growth": 3.7
+  },
+  {
+   "year": 2023,
+   "growth": 5.2
+  },
+  {
+   "year": 2024,
+   "growth": 5.2
+  },
+  {
+   "year": 2025,
+   "growth": 4.4
+  }
+ ],
+ "frontfagUrl": "https://www.regjeringen.no/no/aktuelt/moderat-lonnsvekst-for-ledere-i-staten/id3154937/",
+ "abolition": {
+  "text": "Et lederlønnsutvalg anbefalte i 2022 at ordningen avvikles og at stillingene flyttes til hovedtariffavtalene. Regjeringen sa samme år at den ville avvikle den. Departementet publiserte likevel tall for ordningen for 2025.",
+  "url": "https://www.regjeringen.no/no/aktuelt/vil-avvikle-statens-lederlonnssystem/id2919010/"
+ }
+}

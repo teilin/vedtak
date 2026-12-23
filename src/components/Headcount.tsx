@@ -39,7 +39,7 @@ export function Headcount({ data }: { data: SiteData }) {
   return (
     <section id="ansatte" className="section">
       <SectionHead
-        no="3/5"
+        no="3/6"
         title="De som holder tårnet"
         kicker={`Sysselsatte i staten, kommunene og fylkene, ${y0}–${y1}, sammenlignet med folketallet.`}
       />

@@ -21,7 +21,7 @@ Status (2026-12-23): first static version built. Run `make help` for targets.
   public/data/halloffame.json. It fails if a hall-of-fame rule is no longer in force or a quote is not found word
   for word. Hall-of-fame text (nicknames, quotes, jokes, boring explanations) is edited in data/halloffame.json.
 - Site sections: hero letter, Regeltårnet (scrolly), Æresgalleriet, De som holder tårnet (sectors vs population),
-  Hvem jobber i staten (occupations), Finn din etat (municipal admin + agency search), Kilder.
+  Hvem jobber i staten (occupations), Lederne (manager counts, pay vs CPI, SLS table), Finn din etat (municipal admin + agency search), Kilder.
 - Jokes go in `<Comment>` ("Vår kommentar"), caveats in `<Honest>`, every number gets `<Src>`.
 - Chart colours validated with the dataviz validator: light #1f6fd1/#c8102e on #f7f4ec, dark #4d94ec/#ef5a5b on #17181b.
 
@@ -33,6 +33,15 @@ Status (2026-12-23): first static version built. Run `make help` for targets.
   Military ranks (codes 0xxx) jump between years and are left out of the chart.
 - 12623: state employees by agency (12625 in the old notes below is by immigrant background, not needed).
 - 11917: municipal employees by function, whole country (code EAK).
+- 11418: monthly pay (FTE, incl. bonus and irregular supplements) by occupation and sector, 2015-2025.
+  Occupation 1112 "Toppledere i offentlig administrasjon": state 106310 -> 150840 kr (+41.9%) vs all state +45.5%.
+- 14711: CPI annual average (2025=100), 72.6 (2015) -> 100 (2025).
+
+## Statens lederlønnssystem (SLS), public/data/sls.json
+Hand-curated from regjeringen.no yearly pages (one URL per year in the file), 2015-2025: ~230 top leaders,
+average 1239604 -> 1754201 kr. The government's own pages disagree on 2022 average (1532257 vs 1534083) and
+2024 positions (229 vs 230); both are footnoted on the page. No open data exists by job code (1059 underdirektør,
+1060 avdelingsdirektør etc.); a request to DFD/DFØ would be needed for that.
 
 ## Headcount, main job in sector, Q4 (SSB, original notes)
 | Sector | 2015 | 2020 | Growth |
@@ -97,5 +106,6 @@ Links: https://lovdata.no/dokument/NL/<refid> for laws, https://lovdata.no/dokum
 ## Open items
 - Intermediate tower years (2009, 2011, 2015) have no linked Lovdata annual report yet; the page shows
   "lenke mangler". Find the report URLs and add them in scripts/lovdata.mjs (history.points).
+- Update public/data/sls.json by hand each year when DFD publishes the new SLS page (usually Nov-Dec).
 - No pre-rendering yet (content loads from JSON at runtime), and no og-image.
 - Deploy target for vedtak.devgeek.io not chosen yet (CNAME suggests GitHub Pages).

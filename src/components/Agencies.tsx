@@ -71,7 +71,7 @@ export function Agencies({ data }: { data: SiteData }) {
   return (
     <section id="etater" className="section">
       <SectionHead
-        no="5/5"
+        no="6/6"
         title="Finn din etat"
         kicker={`Ansatte i hver statlige virksomhet, ${y0} og ${y1}. Søk etter etaten du elsker mest.`}
       />

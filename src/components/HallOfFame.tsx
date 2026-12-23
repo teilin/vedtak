@@ -65,7 +65,7 @@ export function HallOfFame({ data }: { data: SiteData }) {
   return (
     <section id="hall" className="section">
       <SectionHead
-        no="2/5"
+        no="2/6"
         title="Æresgalleriet"
         kicker="Åtte regler som gjelder i Norge i dag. Alle sitater er kontrollert ord for ord mot Lovdata. Klikk for å lese."
       />
