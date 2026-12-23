@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "source": "Lovdata, offentlige data (NLOD 2.0)",
+  "url": "https://api.lovdata.no/publicData",
+  "fetched": "2026-12-23",
+  "note": "Gjeldende lover og sentrale forskrifter. Lokale forskrifter er ikke med."
+ },
+ "laws": {
+  "count": 782,
+  "totalWords": 3726197,
+  "oldest": {
+   "refid": "lov/1687-04-15",
+   "title": "Kong Christian Den Femtis Norske Lov",
+   "url": "https://lovdata.no/dokument/NL/lov/1687-04-15"
+  },
+  "longest": {
+   "refid": "lov/1999-05-21-30",
+   "title": "Lov om styrking av menneskerettighetenes stilling i norsk rett (menneskerettsloven)",
+   "url": "https://lovdata.no/dokument/NL/lov/1999-05-21-30",
+   "words": 101144
+  },
+  "temporaryInTitle": 10,
+  "oldestTemporary": {
+   "refid": "lov/1951-06-29-34",
+   "title": "Midlertidig lov om tillegg til lover av 13. desember 1946 om 1) Krigspensjonering for hjemmestyrkepersonell og sivilpersoner og 2) Krigspensjonering for militærpersoner",
+   "url": "https://lovdata.no/dokument/NL/lov/1951-06-29-34"
+  }
+ },
+ "regulations": {
+  "count": 3609,
+  "totalWords": 11496407,
+  "oldest": {
+   "refid": "forskrift/1896-06-26-9805",
+   "title": "Forskrifter angaaende Fremgangsmaaden ved Salg af Leilændingsgods tilhørende Stamhuse m.V.",
+   "url": "https://lovdata.no/dokument/SF/forskrift/1896-06-26-9805"
+  },
+  "longest": {
+   "refid": "forskrift/2013-04-08-391",
+   "title": "Forskrift om kosmetikk og kroppspleieprodukter",
+   "url": "https://lovdata.no/dokument/SF/forskrift/2013-04-08-391",
+   "words": 216182
+  },
+  "temporaryInTitle": 71,
+  "oldestTemporary": {
+   "refid": "forskrift/1967-03-28-9350",
+   "title": "Forskrift om bruk av utenlandsk motorvogn i riket og om særskilt registrering av motorvogn for midlertidig bruk.",
+   "url": "https://lovdata.no/dokument/SF/forskrift/1967-03-28-9350"
+  }
+ },
+ "other": [
+  {
+   "type": "del",
+   "label": "Delegeringsvedtak",
+   "count": 1436
+  },
+  {
+   "type": "ins",
+   "label": "Instrukser",
+   "count": 186
+  },
+  {
+   "type": "stv",
+   "label": "Annet (STV)",
+   "count": 116
+  }
+ ],
+ "history": {
+  "source": "Lovdatas årsmeldinger (avrundede tall)",
+  "note": "Omfatter også lokale forskrifter. Tallene er avrundet og definisjonene kan variere mellom år.",
+  "points": [
+   {
+    "year": 2001,
+    "laws": 715,
+    "regulations": 11500,
+    "url": "https://lovdata.no/static/file/845/aa-2001.pdf"
+   },
+   {
+    "year": 2009,
+    "laws": 780,
+    "regulations": 11000,
+    "url": null
+   },
+   {
+    "year": 2011,
+    "laws": 700,
+    "regulations": 11500,
+    "url": null
+   },
+   {
+    "year": 2015,
+    "laws": 700,
+    "regulations": 11350,
+    "url": null
+   },
+   {
+    "year": 2022,
+    "laws": 795,
+    "regulations": 15000,
+    "url": "https://lovdata.no/static/file/3364/lovdata_arsmelding_2022.pdf",
+    "lawsNote": "litt under 800"
+   }
+  ]
+ }
+}

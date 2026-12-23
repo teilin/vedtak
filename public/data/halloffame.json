@@ -1,0 +1,151 @@
+{
+ "meta": {
+  "source": "Lovdata, offentlige data (NLOD 2.0)",
+  "url": "https://api.lovdata.no/publicData",
+  "fetched": "2026-12-23",
+  "note": "Gjeldende lover og sentrale forskrifter. Lokale forskrifter er ikke med."
+ },
+ "rules": [
+  {
+   "id": "potet",
+   "refid": "forskrift/1996-05-14-498",
+   "base": "SF",
+   "nickname": "Den midlertidige poteten",
+   "teaser": "Midlertidig importforbud mot nederlandske poteter. Innført i 1996.",
+   "quotes": [
+    "Det innføres midlertidig importforbud av poteter fra Nederland."
+   ],
+   "joke": "«Midlertidig» er et relativt begrep. Forbudet er nå eldre enn mange av saksbehandlerne som håndhever det.",
+   "boring": "Mørk ringråte er en alvorlig bakteriesykdom i potet. Forskriften skulle hindre smitte fra Nederland. Ingen har opphevet den, så den gjelder fortsatt.",
+   "title": "Forskrift om tiltak mot mørk ringråte i potet.",
+   "ministry": "Landbruks- og matdepartementet",
+   "inForceFrom": "1996-05-21",
+   "url": "https://lovdata.no/dokument/SF/forskrift/1996-05-14-498",
+   "verified": true
+  },
+  {
+   "id": "syltetoy",
+   "refid": "forskrift/2003-07-03-939",
+   "base": "SF",
+   "nickname": "Gulrot er frukt",
+   "teaser": "I syltetøyets verden er gulrot, agurk og gresskar frukt.",
+   "quotes": [
+    "I denne forskriften anses bær, tomat, spiselig del av rabarbrastilker, gulrot, søtpotet, agurk, gresskar, melon og vannmelon som frukt."
+   ],
+   "joke": "Agurksyltetøy med 35 % fruktinnhold. Juridisk sett et fruktfat.",
+   "boring": "Definisjonen kommer fra EUs syltetøydirektiv (2001/113/EF), som Norge har tatt inn gjennom EØS-avtalen. Den gjelder bare for hva som kan selges som syltetøy, ikke for botanikken.",
+   "title": "Forskrift om syltetøy og lignende produkter.",
+   "ministry": "Landbruks- og matdepartementet",
+   "inForceFrom": "2003-07-12",
+   "url": "https://lovdata.no/dokument/SF/forskrift/2003-07-03-939",
+   "verified": true
+  },
+  {
+   "id": "svalbard",
+   "refid": "forskrift/1988-08-31-744",
+   "base": "SF",
+   "nickname": "Kyr til Pyramiden",
+   "teaser": "Forbudt å ta med dyr til Svalbard, unntatt kyr, griser, hester og høns til Barentsburg og Pyramiden.",
+   "quotes": [
+    "Det er forbudt å innføre til Svalbard levende pattedyr og fugler av alle slag.",
+    "kyr, griser, hester og høns som er nødvendig for å opprettholde husdyrholdet i Barentsburg og Pyramiden."
+   ],
+   "joke": "Planlegger du å åpne gård i en russisk gruveby på 78 grader nord, er paragrafen klar for deg.",
+   "boring": "Forbudet skal hindre at dyr tar med seg smitte til Svalbard. Unntaket ble skrevet for husdyrholdet i de russiske gruvebyene.",
+   "title": "Forskrift om forbud mot innførsel av dyr til Svalbard.",
+   "ministry": "Landbruks- og matdepartementet",
+   "inForceFrom": "1988-10-01",
+   "url": "https://lovdata.no/dokument/SF/forskrift/1988-08-31-744",
+   "verified": true
+  },
+  {
+   "id": "helligdag",
+   "refid": "lov/1995-02-24-12",
+   "base": "NL",
+   "paragraph": "§ 5",
+   "nickname": "Søndagsåpent per kvadratmeter",
+   "teaser": "Butikken kan holde åpent på søndag hvis den er liten nok. Bensinstasjoner får 50 kvadratmeter ekstra.",
+   "quotes": [
+    "en samlet salgsflate som ikke overstiger 100 kvm",
+    "bensinstasjoner med en samlet salgsflate som ikke overstiger 150 kvm"
+   ],
+   "joke": "Hviledagens hellighet måles i kvadratmeter. Bensinstasjoner er 50 % mer hellige.",
+   "boring": "Loven skal verne helligdagsfreden og de ansattes fritid, men samtidig la folk handle det nødvendigste. Grensene er et kompromiss mellom de to.",
+   "title": "Lov om helligdager og helligdagsfred",
+   "ministry": "Barne- og familiedepartementet",
+   "inForceFrom": "1995-02-24",
+   "url": "https://lovdata.no/dokument/NL/lov/1995-02-24-12",
+   "verified": true
+  },
+  {
+   "id": "vimpel",
+   "refid": "lov/1741-02-17",
+   "base": "NL",
+   "nickname": "Vimpelforbudet av 1741",
+   "teaser": "En lov fra 1741 som forbyr handelsskip å føre vimpel. Fortsatt i kraft.",
+   "quotes": [
+    "maa understaa sig enten i Søen, paa nogen indenlandsk Rhed eller Havn, eller og paa fremmede Kyster og Havne at føre nogen Vimpel eller Kgl. Flag og Gjøs med Split i"
+   ],
+   "joke": "Loven har overlevd eneveldet, unionen med Danmark, unionen med Sverige og flere rettskrivingsreformer. Vimpelen holdes fortsatt nede.",
+   "boring": "Splittflagget og vimpelen var forbeholdt Kongens skip. Regelen skiller fortsatt statens fartøy fra handelsskip.",
+   "title": "Forbud paa Vimpel-Føring",
+   "ministry": "Utenriksdepartementet",
+   "inForceFrom": null,
+   "url": "https://lovdata.no/dokument/NL/lov/1741-02-17",
+   "verified": true
+  },
+  {
+   "id": "albania",
+   "refid": "forskrift/1999-03-26-376",
+   "base": "SF",
+   "nickname": "Albanske sekkedyr",
+   "teaser": "Forbudt å importere albanske bløtdyr, pigghuder, sekkedyr og sjølevende snegler. I enhver form.",
+   "quotes": [
+    "toskallete bløtdyr, pigghuder, sekkedyr og sjølevende snegler i enhver form"
+   ],
+   "joke": "«I enhver form». Også som kunstverk, antar vi. Ingen sjanser tas.",
+   "boring": "Forskriften gjennomfører en EU-beslutning om mattrygghet (2004/225/EF), som Norge er bundet av gjennom EØS-avtalen. Skjell kan samle opp giftstoffer og smitte fra sjøen de vokser i.",
+   "title": "Forskrift om forbud mot import av toskallete bløtdyr, pigghuder, sekkedyr og sjølevende snegler samt levende fisk og skalldyr med opprinnelse i Albania",
+   "ministry": "Helse- og omsorgsdepartementet",
+   "inForceFrom": "1999-03-26",
+   "url": "https://lovdata.no/dokument/SF/forskrift/1999-03-26-376",
+   "verified": true
+  },
+  {
+   "id": "gamalost",
+   "refid": "forskrift/2006-11-14-1235",
+   "base": "SF",
+   "nickname": "Muggen skal strykes inn for hånd",
+   "teaser": "Forskriften sier når muggen skal strykes ned i gamalosten. For hånd.",
+   "quotes": [
+    "skal ein stryke muggmycelet manuelt ned i osten to gonger",
+    "vanlegvis første gong etter 3 dagar og andre gong etter 5 dagar"
+   ],
+   "joke": "Staten regulerer hvordan mugg skal stryke. Rettmessig brukar: TINE SA. Rettmessig stryker: ukjent.",
+   "boring": "Gamalost frå Vik har beskyttet geografisk betegnelse. For å få bruke navnet må produsenten følge en fast produktbeskrivelse, og den står i forskriften.",
+   "title": "Forskrift om vern av produktnemninga Gamalost frå Vik som beskytta geografisk nemning.",
+   "ministry": "Landbruks- og matdepartementet",
+   "inForceFrom": "2006-11-14",
+   "url": "https://lovdata.no/dokument/SF/forskrift/2006-11-14-1235",
+   "verified": true
+  },
+  {
+   "id": "sjomannsprest",
+   "refid": "forskrift/1956-09-14-3",
+   "base": "SF",
+   "nickname": "Vielse hos sjømannspresten",
+   "teaser": "En forskrift fra 1956 krever at en av brudefolkene er medlem av statskirken. Statskirken ble avviklet i 2017.",
+   "quotes": [
+    "Minst en av brudefolkene må være medlem av statskirken.",
+    "må den annen enten være dissenter eller unitarier eller bekjenne seg til den mosaiske tro"
+   ],
+   "joke": "Forskriften krever medlemskap i en institusjon som formelt ikke finnes lenger. Den står likevel fortsatt.",
+   "boring": "Forskriften er fra en tid da Den norske kirke var statskirke. Sjømannsprester fikk vigselsrett i bestemte havner. Ingen har ryddet den bort, så den står fortsatt i Lovdatas samling av gjeldende forskrifter.",
+   "title": "Forskrift for vigsel ved sjømannsprest utsendt av Den norske Sjømannsmisjon.",
+   "ministry": "Kultur- og likestillingsdepartementet",
+   "inForceFrom": null,
+   "url": "https://lovdata.no/dokument/SF/forskrift/1956-09-14-3",
+   "verified": true
+  }
+ ]
+}

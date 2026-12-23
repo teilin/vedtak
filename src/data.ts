@@ -1,0 +1,136 @@
+import { useEffect, useState } from 'react';
+
+export type Values = Record<string, number | null>;
+
+export interface Meta {
+  table?: string;
+  source: string;
+  url: string;
+  updated?: string;
+  fetched: string;
+  note?: string;
+}
+
+export interface Series {
+  code: string;
+  label: string;
+  values: Values;
+}
+
+export interface Sectors {
+  meta: Meta;
+  years: string[];
+  series: Series[];
+}
+export interface Population {
+  meta: Meta;
+  years: string[];
+  values: Values;
+}
+export interface StateOccupations {
+  meta: Meta;
+  years: string[];
+  occupations: Series[];
+}
+export interface StateAgencies {
+  meta: Meta;
+  years: string[];
+  units: (Series & { sub: boolean })[];
+}
+export interface MunicipalFunctions {
+  meta: Meta;
+  years: string[];
+  functions: Series[];
+}
+
+interface DocRef {
+  refid: string;
+  title: string;
+  url: string;
+}
+export interface RuleSet {
+  count: number;
+  totalWords: number;
+  oldest: DocRef;
+  longest: DocRef & { words: number };
+  temporaryInTitle: number;
+  oldestTemporary: DocRef | null;
+}
+export interface Lovdata {
+  meta: Meta;
+  laws: RuleSet;
+  regulations: RuleSet;
+  other: { type: string; label: string; count: number }[];
+  history: {
+    source: string;
+    note: string;
+    points: { year: number; laws: number; regulations: number; url: string | null; lawsNote?: string }[];
+  };
+}
+
+export interface Rule {
+  id: string;
+  refid: string;
+  base: 'NL' | 'SF';
+  paragraph?: string;
+  nickname: string;
+  teaser: string;
+  quotes: string[];
+  joke: string;
+  boring: string;
+  title: string;
+  ministry: string | null;
+  inForceFrom: string | null;
+  url: string;
+  verified: boolean;
+}
+export interface HallOfFame {
+  meta: Meta;
+  rules: Rule[];
+}
+
+export interface SiteData {
+  sectors: Sectors;
+  population: Population;
+  occupations: StateOccupations;
+  agencies: StateAgencies;
+  municipal: MunicipalFunctions;
+  lovdata: Lovdata;
+  hof: HallOfFame;
+}
+
+const files = {
+  sectors: 'sectors.json',
+  population: 'population.json',
+  occupations: 'state-occupations.json',
+  agencies: 'state-agencies.json',
+  municipal: 'municipal-functions.json',
+  lovdata: 'lovdata.json',
+  hof: 'halloffame.json',
+} as const;
+
+async function loadAll(): Promise<SiteData> {
+  const entries = await Promise.all(
+    Object.entries(files).map(async ([key, file]) => {
+      const res = await fetch(`${import.meta.env.BASE_URL}data/${file}`);
+      if (!res.ok) throw new Error(`Kunne ikke hente ${file} (${res.status})`);
+      return [key, await res.json()] as const;
+    }),
+  );
+  return Object.fromEntries(entries) as unknown as SiteData;
+}
+
+export function useSiteData() {
+  const [data, setData] = useState<SiteData | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  useEffect(() => {
+    loadAll().then(setData, (e: Error) => setError(e.message));
+  }, []);
+  return { data, error };
+}
+
+export const series = (list: Series[], code: string) => {
+  const s = list.find((x) => x.code === code);
+  if (!s) throw new Error(`Mangler serie ${code}`);
+  return s;
+};
