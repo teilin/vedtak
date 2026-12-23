@@ -1,4 +1,4 @@
-.PHONY: help install dev build preview data data-download data-ssb data-lovdata clean
+.PHONY: help install dev build preview data data-download data-ssb data-lovdata og-image clean
 
 LOVDATA := https://api.lovdata.no/v1/publicData/get
 
@@ -33,5 +33,8 @@ data-download: ## Download Lovdata's current laws and regulations into data-raw/
 data-lovdata: ## Count rules and verify the hall of fame from data-raw/
 	node scripts/lovdata.mjs
 
+og-image: node_modules ## Regenerate public/og-image.png and apple-touch-icon.png (needs Chromium)
+	node scripts/og-image.mjs
+
 clean: ## Remove build output and dependencies
-	rm -rf dist node_modules
+	rm -rf dist dist-ssr node_modules

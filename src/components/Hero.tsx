@@ -24,8 +24,7 @@ export function Hero({ data }: { data: SiteData }) {
         </div>
 
         <h1>
-          <span className="eyebrow">Vedtak</span>
-          om at Norge har ganske mange regler
+          <span className="eyebrow">Vedtak</span> om at Norge har ganske mange regler
         </h1>
 
         <p className="lead">

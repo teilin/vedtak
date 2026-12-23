@@ -1,4 +1,4 @@
-import { useSiteData } from './data';
+import type { SiteData } from './data';
 import { Agencies } from './components/Agencies';
 import { HallOfFame } from './components/HallOfFame';
 import { HealthTrusts } from './components/HealthTrusts';
@@ -9,13 +9,11 @@ import { Occupations } from './components/Occupations';
 import { Sources } from './components/Sources';
 import { Tower } from './components/Tower';
 
-export function App() {
-  const { data, error } = useSiteData();
-
+export function App({ data }: { data: SiteData }) {
   return (
     <>
-      <nav className="topbar">
-        <a href="#" className="brand">
+      <nav className="topbar" aria-label="Seksjoner">
+        <a href="#" className="brand" aria-label="Vedtak, til toppen">
           <span className="brand-mark">V</span> vedtak
         </a>
         <div className="topnav">
@@ -31,21 +29,15 @@ export function App() {
         <span className="satire-badge">Satire · ekte tall</span>
       </nav>
       <main>
-        {error && <p className="loading">Saken kunne ikke behandles: {error}</p>}
-        {!data && !error && <p className="loading">Saken er under behandling …</p>}
-        {data && (
-          <>
-            <Hero data={data} />
-            <Tower data={data} />
-            <HallOfFame data={data} />
-            <Headcount data={data} />
-            <Occupations data={data} />
-            <Leaders data={data} />
-            <HealthTrusts data={data} />
-            <Agencies data={data} />
-            <Sources data={data} />
-          </>
-        )}
+        <Hero data={data} />
+        <Tower data={data} />
+        <HallOfFame data={data} />
+        <Headcount data={data} />
+        <Occupations data={data} />
+        <Leaders data={data} />
+        <HealthTrusts data={data} />
+        <Agencies data={data} />
+        <Sources data={data} />
       </main>
       <footer className="footer">
         <p>

@@ -1,5 +1,3 @@
-import { useEffect, useState } from 'react';
-
 export type Values = Record<string, number | null>;
 
 export interface Meta {
@@ -175,7 +173,8 @@ export interface SiteData {
   healthLeaders: HealthLeaders;
 }
 
-const files = {
+/** Data files in public/data/, keyed by their SiteData field. Also used by scripts/prerender.mjs. */
+export const dataFiles = {
   sectors: 'sectors.json',
   population: 'population.json',
   occupations: 'state-occupations.json',
@@ -190,9 +189,9 @@ const files = {
   healthLeaders: 'health-leaders.json',
 } as const;
 
-async function loadAll(): Promise<SiteData> {
+export async function loadAll(): Promise<SiteData> {
   const entries = await Promise.all(
-    Object.entries(files).map(async ([key, file]) => {
+    Object.entries(dataFiles).map(async ([key, file]) => {
       const res = await fetch(`${import.meta.env.BASE_URL}data/${file}`);
       if (!res.ok) throw new Error(`Kunne ikke hente ${file} (${res.status})`);
       return [key, await res.json()] as const;
@@ -201,14 +200,6 @@ async function loadAll(): Promise<SiteData> {
   return Object.fromEntries(entries) as unknown as SiteData;
 }
 
-export function useSiteData() {
-  const [data, setData] = useState<SiteData | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  useEffect(() => {
-    loadAll().then(setData, (e: Error) => setError(e.message));
-  }, []);
-  return { data, error };
-}
 
 export const series = (list: Series[], code: string) => {
   const s = list.find((x) => x.code === code);

@@ -22,6 +22,12 @@ Status (2026-12-23): first static version built. Run `make help` for targets.
   for word. Hall-of-fame text (nicknames, quotes, jokes, boring explanations) is edited in data/halloffame.json.
 - Site sections: hero letter, Regeltårnet (scrolly), Æresgalleriet, De som holder tårnet (sectors vs population),
   Hvem jobber i staten (occupations), Lederne (manager counts, pay vs CPI, SLS table), Helseforetakene (direktør titles, staffing, admin, pay), Finn din etat (municipal admin + agency search), Kilder.
+- SEO: `npm run build` pre-renders the whole page into dist/index.html (src/entry-server.tsx +
+  scripts/prerender.mjs), adds JSON-LD (WebSite + Article with isBasedOn sources), fills the meta description
+  from the data (keep it under ~160 chars) and writes dist/sitemap.xml. The client loads the JSON first, then
+  replaces the pre-rendered page (no hydration, so build-time and view-time dates may differ safely).
+- `make og-image` regenerates public/og-image.png and apple-touch-icon.png with local Chromium; rerun when the
+  rule counts change.
 - Jokes go in `<Comment>` ("Vår kommentar"), caveats in `<Honest>`, every number gets `<Src>`.
 - Chart colours validated with the dataviz validator: light #1f6fd1/#c8102e on #f7f4ec, dark #4d94ec/#ef5a5b on #17181b.
 
@@ -121,5 +127,4 @@ Links: https://lovdata.no/dokument/NL/<refid> for laws, https://lovdata.no/dokum
   "lenke mangler". Find the report URLs and add them in scripts/lovdata.mjs (history.points).
 - Update public/data/health-leaders.json when new lederlønnsrapporter / Storting answers come (spring each year).
 - Update public/data/sls.json by hand each year when DFD publishes the new SLS page (usually Nov-Dec).
-- No pre-rendering yet (content loads from JSON at runtime), and no og-image.
 - Deploy target for vedtak.devgeek.io not chosen yet (CNAME suggests GitHub Pages).
