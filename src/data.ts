@@ -116,6 +116,50 @@ export interface Sls {
   abolition: { text: string; url: string };
 }
 
+export interface HealthStaff {
+  meta: Meta;
+  years: string[];
+  series: { region: string; regionLabel: string; code: string; label: string; values: Values }[];
+}
+export interface DirectorRow {
+  name: string;
+  region?: string;
+  type?: 'RHF' | 'HF';
+  directors: number;
+  cost: number;
+  employees: number;
+  wageCosts: number;
+}
+export interface HealthLeaders {
+  meta: Meta;
+  directors: {
+    question: string;
+    url: string;
+    answerUrl: string;
+    note: string;
+    quote: string;
+    central: DirectorRow[];
+    trusts: DirectorRow[];
+  };
+  comms: { question: string; url: string; note: string; year: number; rows: { name: string; total: number }[] };
+  admin: {
+    question: string;
+    url: string;
+    note: string;
+    regions: { region: string; text: string }[];
+    typo: string;
+  };
+  ceo: {
+    source: string;
+    url: string;
+    note: string;
+    rhf: { name: string; y2024: number; y2025: number | null; growth: number | null; note?: string }[];
+    hfNord: { name: string; y2025: number; growth: number | null }[];
+    benchmark: { text: string; value: number; source: string; url: string };
+  };
+  efficiency: { text: string; url: string };
+}
+
 export interface SiteData {
   sectors: Sectors;
   population: Population;
@@ -127,6 +171,8 @@ export interface SiteData {
   salaries: Salaries;
   cpi: Cpi;
   sls: Sls;
+  healthStaff: HealthStaff;
+  healthLeaders: HealthLeaders;
 }
 
 const files = {
@@ -140,6 +186,8 @@ const files = {
   salaries: 'salaries.json',
   cpi: 'cpi.json',
   sls: 'sls.json',
+  healthStaff: 'health-staff.json',
+  healthLeaders: 'health-leaders.json',
 } as const;
 
 async function loadAll(): Promise<SiteData> {

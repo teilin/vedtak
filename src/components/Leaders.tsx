@@ -62,7 +62,7 @@ export function Leaders({ data }: { data: SiteData }) {
   return (
     <section id="ledere" className="section">
       <SectionHead
-        no="5/6"
+        no="5/7"
         title="Lederne"
         kicker="Hvor mange ledere har staten, og hva tjener de? Fra direktøren som leder direktoratet til lederen som leder lederne."
       />

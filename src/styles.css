@@ -923,6 +923,38 @@ main {
   padding-left: 20px;
 }
 
+/* ---------- health trusts ---------- */
+.region-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 8px 0 18px;
+}
+.region-card {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  padding: 12px 16px;
+  font-size: 15px;
+}
+.region-card p {
+  margin: 6px 0 0;
+}
+.official-quote {
+  max-width: 720px;
+  margin: 28px 0 8px;
+  padding: 18px 22px;
+  background: var(--card);
+  border-left: 4px solid var(--navy);
+  font-size: 19px;
+  font-style: italic;
+}
+.official-quote cite {
+  display: block;
+  margin-top: 10px;
+  font: normal 13px var(--serif);
+  color: var(--ink-2);
+}
+
 /* ---------- tables ---------- */
 .table-wrap {
   overflow-x: auto;

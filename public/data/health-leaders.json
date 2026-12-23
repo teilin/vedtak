@@ -1,0 +1,649 @@
+{
+ "meta": {
+  "source": "Stortinget, skriftlige spørsmål til helse- og omsorgsministeren (svar fra Helse- og omsorgsdepartementet)",
+  "fetched": "2026-12-23",
+  "curated": true,
+  "note": "Tallene er skrevet av for hånd fra svarene. Kildene er lenket per tabell."
+ },
+ "directors": {
+  "question": "Spørsmål nr. 121 (2025–2026), besvart 28. oktober 2025",
+  "url": "https://www.stortinget.no/globalassets/pdf/dokumentserien/2025-2026/dok15-202526-0121-vedlegg.pdf",
+  "answerUrl": "https://www.stortinget.no/globalassets/pdf/dokumentserien/2025-2026/dokument-15-1-202526.pdf",
+  "note": "Antall ansatte med «direktør» i stillingstittelen, samlede utgifter til lønn og godtgjørelse for dem, totalt antall ansatte og totale lønnskostnader. Departementet understreker at «direktør» i tittelen ikke nødvendigvis betyr personalansvar eller lederoppgaver. Helse Nord har oppgitt tall med desimaler (trolig årsverk), og lønnskostnadene for Helse Nords foretak ser ikke ut til å være beregnet på samme måte som for de andre.",
+  "quote": "Jeg er kjent med at Helse- og omsorgsdepartementet i sine innspill til forhandlinger av hovedtariffavtalen, har ønsket å fjerne «direktør» fra enkelte stillingskoder, men at partene etter forhandlingene har opprettholdt disse.",
+  "central": [
+   {
+    "name": "Helse- og omsorgsdepartementet",
+    "directors": 58,
+    "cost": 76958870,
+    "employees": 228,
+    "wageCosts": 275517443
+   },
+   {
+    "name": "Direktoratet for strålevern og atomsikkerhet",
+    "directors": 20,
+    "cost": 24800000.0,
+    "employees": 167,
+    "wageCosts": 140669662
+   },
+   {
+    "name": "Statens helsetilsyn",
+    "directors": 22,
+    "cost": 32600000.0,
+    "employees": 114,
+    "wageCosts": 112116936
+   },
+   {
+    "name": "Folkehelseinstituttet",
+    "directors": 100,
+    "cost": 138400000.0,
+    "employees": 1298,
+    "wageCosts": 1004771664
+   },
+   {
+    "name": "Direktoratet for medisinske produkter",
+    "directors": 7,
+    "cost": 10800000.0,
+    "employees": 395,
+    "wageCosts": 290475458
+   },
+   {
+    "name": "Norsk pasientskadeerstatning",
+    "directors": 7,
+    "cost": 10800000.0,
+    "employees": 170,
+    "wageCosts": 119500000
+   },
+   {
+    "name": "Nasjonalt klageorgan for helsetjenesten",
+    "directors": 10,
+    "cost": 15500000.0,
+    "employees": 160,
+    "wageCosts": 114479011
+   },
+   {
+    "name": "Helsedirektoratet",
+    "directors": 65,
+    "cost": 108300000.0,
+    "employees": 845,
+    "wageCosts": 769370810
+   },
+   {
+    "name": "Statens undersøkelseskommisjon for helse- og omsorgstjenesten",
+    "directors": 5,
+    "cost": 8650000.0,
+    "employees": 28,
+    "wageCosts": 25939664
+   },
+   {
+    "name": "Bioteknologirådet",
+    "directors": 1,
+    "cost": 1800000.0,
+    "employees": 8,
+    "wageCosts": 6798900
+   }
+  ],
+  "trusts": [
+   {
+    "name": "Helse Førde HF",
+    "region": "Vest",
+    "type": "HF",
+    "directors": 9,
+    "cost": 24823482,
+    "employees": 3199,
+    "wageCosts": 2560028341
+   },
+   {
+    "name": "Helse Bergen HF",
+    "region": "Vest",
+    "type": "HF",
+    "directors": 52,
+    "cost": 66322714,
+    "employees": 14026,
+    "wageCosts": 11498564887
+   },
+   {
+    "name": "Helse Fonna HF",
+    "region": "Vest",
+    "type": "HF",
+    "directors": 10,
+    "cost": 20929708,
+    "employees": 4291,
+    "wageCosts": 3259695415
+   },
+   {
+    "name": "Helse Stavanger HF",
+    "region": "Vest",
+    "type": "HF",
+    "directors": 15,
+    "cost": 28569793,
+    "employees": 8726,
+    "wageCosts": 6738182817
+   },
+   {
+    "name": "Sjukehusapoteka Vest HF",
+    "region": "Vest",
+    "type": "HF",
+    "directors": 5,
+    "cost": 9230298,
+    "employees": 349,
+    "wageCosts": 251957989
+   },
+   {
+    "name": "Helse Vest IKT AS",
+    "region": "Vest",
+    "type": "HF",
+    "directors": 1,
+    "cost": 2465948,
+    "employees": 780,
+    "wageCosts": 732921801
+   },
+   {
+    "name": "Helse Vest RHF",
+    "region": "Vest",
+    "type": "RHF",
+    "directors": 10,
+    "cost": 17282000,
+    "employees": 84,
+    "wageCosts": 96966471
+   },
+   {
+    "name": "Helse Sør-Øst RHF",
+    "region": "Sør-Øst",
+    "type": "RHF",
+    "directors": 25,
+    "cost": 60578547,
+    "employees": 192,
+    "wageCosts": 286276923
+   },
+   {
+    "name": "Oslo universitetssykehus HF",
+    "region": "Sør-Øst",
+    "type": "HF",
+    "directors": 10,
+    "cost": 26736879,
+    "employees": 20419,
+    "wageCosts": 16428886597
+   },
+   {
+    "name": "Akershus universitetssykehus HF",
+    "region": "Sør-Øst",
+    "type": "HF",
+    "directors": 25,
+    "cost": 62965787,
+    "employees": 8608,
+    "wageCosts": 8977079862
+   },
+   {
+    "name": "Sykehuset Telemark HF",
+    "region": "Sør-Øst",
+    "type": "HF",
+    "directors": 6,
+    "cost": 13425744,
+    "employees": 3330,
+    "wageCosts": 3299087000
+   },
+   {
+    "name": "Sykehuset Østfold HF",
+    "region": "Sør-Øst",
+    "type": "HF",
+    "directors": 8,
+    "cost": 15984630,
+    "employees": 7335,
+    "wageCosts": 5572676000
+   },
+   {
+    "name": "Sykehuset Innlandet HF",
+    "region": "Sør-Øst",
+    "type": "HF",
+    "directors": 20,
+    "cost": 37169877,
+    "employees": 8118,
+    "wageCosts": 6870441000
+   },
+   {
+    "name": "Sykehuset i Vestfold HF",
+    "region": "Sør-Øst",
+    "type": "HF",
+    "directors": 7,
+    "cost": 16846783,
+    "employees": 5649,
+    "wageCosts": 4790588611
+   },
+   {
+    "name": "Sørlandet sykehus HF",
+    "region": "Sør-Øst",
+    "type": "HF",
+    "directors": 12,
+    "cost": 26422193,
+    "employees": 6406,
+    "wageCosts": 5839859076
+   },
+   {
+    "name": "Vestre Viken HF",
+    "region": "Sør-Øst",
+    "type": "HF",
+    "directors": 18,
+    "cost": 42254801,
+    "employees": 9873,
+    "wageCosts": 8578493162
+   },
+   {
+    "name": "Sunnaas sykehus HF",
+    "region": "Sør-Øst",
+    "type": "HF",
+    "directors": 7,
+    "cost": 15586872,
+    "employees": 800,
+    "wageCosts": 529683779
+   },
+   {
+    "name": "Sykehusapotekene HF",
+    "region": "Sør-Øst",
+    "type": "HF",
+    "directors": 10,
+    "cost": 22243146,
+    "employees": 1115,
+    "wageCosts": 788433477
+   },
+   {
+    "name": "Sykehuspartner HF",
+    "region": "Sør-Øst",
+    "type": "HF",
+    "directors": 9,
+    "cost": 22061000,
+    "employees": 2018,
+    "wageCosts": 2108073000
+   },
+   {
+    "name": "Finnmarkssykehuset HF",
+    "region": "Nord",
+    "type": "HF",
+    "directors": 2.1,
+    "cost": 4524364,
+    "employees": 1837,
+    "wageCosts": 229217728
+   },
+   {
+    "name": "Universitetssykehuset Nord-Norge HF",
+    "region": "Nord",
+    "type": "HF",
+    "directors": 1.9,
+    "cost": 5091930,
+    "employees": 7198.1,
+    "wageCosts": 1274427979
+   },
+   {
+    "name": "Nordlandssykehuset HF",
+    "region": "Nord",
+    "type": "HF",
+    "directors": 3.8,
+    "cost": 8621678,
+    "employees": 4039.2,
+    "wageCosts": 696360315
+   },
+   {
+    "name": "Helgelandssykehuset HF",
+    "region": "Nord",
+    "type": "HF",
+    "directors": 3.9,
+    "cost": 8252288,
+    "employees": 1824.8,
+    "wageCosts": 283457003
+   },
+   {
+    "name": "Sykehusapoteket HF (Nord)",
+    "region": "Nord",
+    "type": "HF",
+    "directors": 1,
+    "cost": 2310550,
+    "employees": 169.8,
+    "wageCosts": 28381876
+   },
+   {
+    "name": "Helse Nord IKT HF",
+    "region": "Nord",
+    "type": "HF",
+    "directors": 2.6,
+    "cost": 5353309,
+    "employees": 496.2,
+    "wageCosts": 88972500
+   },
+   {
+    "name": "Helse Nord RHF",
+    "region": "Nord",
+    "type": "RHF",
+    "directors": 11.2,
+    "cost": 24841060,
+    "employees": 122.7,
+    "wageCosts": 30467596
+   },
+   {
+    "name": "Helse Møre og Romsdal HF",
+    "region": "Midt-Norge",
+    "type": "HF",
+    "directors": 7,
+    "cost": 16727073,
+    "employees": 6127,
+    "wageCosts": 5827474000
+   },
+   {
+    "name": "Hemit HF",
+    "region": "Midt-Norge",
+    "type": "HF",
+    "directors": 4,
+    "cost": 8741704,
+    "employees": 460,
+    "wageCosts": 463563000
+   },
+   {
+    "name": "Sykehusapotekene Midt-Norge HF",
+    "region": "Midt-Norge",
+    "type": "HF",
+    "directors": 5,
+    "cost": 8755082,
+    "employees": 308,
+    "wageCosts": 693194240
+   },
+   {
+    "name": "St. Olavs hospital HF",
+    "region": "Midt-Norge",
+    "type": "HF",
+    "directors": 7,
+    "cost": 19332428,
+    "employees": 11717,
+    "wageCosts": 10384345360
+   },
+   {
+    "name": "Helse Nord-Trøndelag HF",
+    "region": "Midt-Norge",
+    "type": "HF",
+    "directors": 6,
+    "cost": 13280280,
+    "employees": 2890,
+    "wageCosts": 3242057077
+   },
+   {
+    "name": "Helse Midt-Norge RHF",
+    "region": "Midt-Norge",
+    "type": "RHF",
+    "directors": 9.7,
+    "cost": 22373768,
+    "employees": 86.9,
+    "wageCosts": 118486397
+   },
+   {
+    "name": "Sykehusbygg HF",
+    "region": "Felleseid",
+    "type": "HF",
+    "directors": 6,
+    "cost": 13798396,
+    "employees": 186,
+    "wageCosts": 285611218
+   },
+   {
+    "name": "Luftambulansetjenesten HF",
+    "region": "Felleseid",
+    "type": "HF",
+    "directors": 1,
+    "cost": 2258956,
+    "employees": 28.7,
+    "wageCosts": 33223399
+   },
+   {
+    "name": "Pasientreiser HF",
+    "region": "Felleseid",
+    "type": "HF",
+    "directors": 3,
+    "cost": 5552233,
+    "employees": 125,
+    "wageCosts": 104096165
+   },
+   {
+    "name": "Helsetjenestens driftsorganisasjon for nødnett HF",
+    "region": "Felleseid",
+    "type": "HF",
+    "directors": 1,
+    "cost": 1984397,
+    "employees": 186,
+    "wageCosts": 91812668
+   },
+   {
+    "name": "Sykehusinnkjøp HF",
+    "region": "Felleseid",
+    "type": "HF",
+    "directors": 11,
+    "cost": 21203206,
+    "employees": 364,
+    "wageCosts": 399061846
+   }
+  ]
+ },
+ "comms": {
+  "question": "Spørsmål nr. 124 (2025–2026), besvart 28. oktober 2025",
+  "url": "https://www.stortinget.no/globalassets/pdf/dokumentserien/2025-2026/dok15-202526-0124-vedlegg.pdf",
+  "note": "Samlet godtgjørelse i 2024, inkludert pensjonsopptjening, for kommunikasjonsdirektøren (i Helse Nords lokale foretak: den som har ansvaret for kommunikasjon). Foretakene har beregnet pensjon ulikt.",
+  "year": 2024,
+  "rows": [
+   {
+    "name": "Helse Førde HF",
+    "total": 1210699
+   },
+   {
+    "name": "Helse Bergen HF",
+    "total": 1642116
+   },
+   {
+    "name": "Helse Fonna HF",
+    "total": 1394558
+   },
+   {
+    "name": "Helse Stavanger HF",
+    "total": 1640090
+   },
+   {
+    "name": "Sjukehusapoteka Vest HF",
+    "total": 1248664
+   },
+   {
+    "name": "Helse Vest RHF",
+    "total": 1850372
+   },
+   {
+    "name": "Helse Sør-Øst RHF",
+    "total": 1925600
+   },
+   {
+    "name": "Oslo universitetssykehus HF",
+    "total": 1913281
+   },
+   {
+    "name": "Akershus universitetssykehus HF",
+    "total": 1980000
+   },
+   {
+    "name": "Sykehuset Telemark HF",
+    "total": 1615084
+   },
+   {
+    "name": "Sykehuset Østfold HF",
+    "total": 1448391
+   },
+   {
+    "name": "Sykehuset Innlandet HF",
+    "total": 1620046
+   },
+   {
+    "name": "Sykehuset i Vestfold HF",
+    "total": 1799670
+   },
+   {
+    "name": "Sørlandet sykehus HF",
+    "total": 1552945
+   },
+   {
+    "name": "Vestre Viken HF",
+    "total": 1972323
+   },
+   {
+    "name": "Sunnaas sykehus HF",
+    "total": 1828637
+   },
+   {
+    "name": "Sykehuspartner HF",
+    "total": 1391000
+   },
+   {
+    "name": "Helse Nord RHF",
+    "total": 1871014
+   },
+   {
+    "name": "Helse Møre og Romsdal HF",
+    "total": 1840000
+   },
+   {
+    "name": "Hemit HF",
+    "total": 1360000
+   },
+   {
+    "name": "St. Olavs hospital HF",
+    "total": 1830000
+   },
+   {
+    "name": "Helse Nord-Trøndelag HF",
+    "total": 1471000
+   },
+   {
+    "name": "Helse Midt-Norge RHF",
+    "total": 1892000
+   },
+   {
+    "name": "Finnmarkssykehuset HF",
+    "total": 1425323
+   },
+   {
+    "name": "Helgelandssykehuset HF",
+    "total": 1261837
+   },
+   {
+    "name": "Nordlandssykehuset HF",
+    "total": 1371440
+   },
+   {
+    "name": "Universitetssykehuset Nord-Norge HF",
+    "total": 1598064
+   }
+  ]
+ },
+ "admin": {
+  "question": "Spørsmål nr. 911 (2025–2026), besvart 8. januar 2026",
+  "url": "https://stortinget.no/globalassets/pdf/dokumentserien/2025-2026/dokument-15-7-202526.pdf",
+  "note": "De regionale helseforetakene har hver sin måte å telle på. Tallene er brutto månedsverk, 2021–2025, med RHF-enes felles definisjon av administrativt personell der ikke annet står.",
+  "regions": [
+   {
+    "region": "Sør-Øst",
+    "adminGrowth": 2,
+    "totalGrowth": 6,
+    "rhfGrowth": -2.1,
+    "text": "Helseforetakene: administrative +2 %, alle ansatte +6 %. Det regionale foretaket: −2,1 %."
+   },
+   {
+    "region": "Midt-Norge",
+    "adminGrowth": 3.8,
+    "clinicalGrowth": 6.4,
+    "rhfGrowth": -10.3,
+    "text": "Helseforetakene: administrative +3,8 %, kliniske +6,4 %. Det regionale foretaket: −10,3 %."
+   },
+   {
+    "region": "Nord",
+    "adminGrowth": 5.2,
+    "nonAdminGrowth": 3.0,
+    "rhfGrowth": 12.1,
+    "ictGrowth": 53.3,
+    "text": "Sykehusforetakene: administrative +5,2 %, ikke-administrative +3,0 %. Helse Nord IKT HF: +53,3 %. Det regionale foretaket: +12,1 %."
+   },
+   {
+    "region": "Vest",
+    "adminShare2021": 11.5,
+    "adminShare2025": 11.3,
+    "rhfGrowth": 18,
+    "text": "Andel administrasjon og ledelse (netto månedsverk) i helseforetakene: 11,5 % i 2021 og 11,3 % i 2025. Det regionale foretaket inkl. lønns- og regnskapssenter: +18 %."
+   }
+  ],
+  "typo": "Sett i antall ansatte, har ikke-administrativt ansatte økt om lag 3 ganger så mye som ikke-administrativt ansatte."
+ },
+ "ceo": {
+  "source": "Helse Nord RHF, styresak 126-2025 «Lønnsjustering 2025 – adm. direktør» (styremøte 26. november 2025)",
+  "url": "https://www.helse-nord.no/4ad85c/siteassets/dokumenter-og-blokker/4-om-oss/styret/styremoter/styremoter-2025/20251126/styresak-126-2025-lonnsjustering-2025---adm.-direktor.pdf",
+  "note": "Avtalt fastlønn. I tillegg kommer pensjonsavtale, og for Helse Nord RHF også dekning av pendlerkostnader. Ingen variabel lønn.",
+  "rhf": [
+   {
+    "name": "Helse Sør-Øst RHF",
+    "y2024": 2830551,
+    "y2025": 2965000,
+    "growth": 4.4
+   },
+   {
+    "name": "Helse Vest RHF",
+    "y2024": 2472400,
+    "y2025": 2581200,
+    "growth": 4.4
+   },
+   {
+    "name": "Helse Midt-Norge RHF",
+    "y2024": 2440640,
+    "y2025": 2545588,
+    "growth": 4.3
+   },
+   {
+    "name": "Helse Nord RHF",
+    "y2024": 2450000,
+    "y2025": null,
+    "growth": null,
+    "note": "2 450 000 kr før lønnsoppgjøret i 2025. Styret behandlet økningen i møtet 26. november 2025."
+   }
+  ],
+  "hfNord": [
+   {
+    "name": "Universitetssykehuset Nord-Norge HF",
+    "y2025": 2125000,
+    "growth": 0
+   },
+   {
+    "name": "Nordlandssykehuset HF",
+    "y2025": 2074622,
+    "growth": 4.2
+   },
+   {
+    "name": "Finnmarkssykehuset HF",
+    "y2025": 2031833,
+    "growth": 4.4
+   },
+   {
+    "name": "Helgelandssykehuset HF",
+    "y2025": 1867300,
+    "growth": null
+   },
+   {
+    "name": "Helse Nord IKT HF",
+    "y2025": 1862000,
+    "growth": null
+   },
+   {
+    "name": "Sykehusapotek Nord HF",
+    "y2025": 1797023,
+    "growth": 4.4
+   }
+  ],
+  "benchmark": {
+   "text": "I Helse Sør-Øst hadde 10 prosent av fulltidsansatte overleger en totallønn på 1 890 922 kroner eller mer i 2024. Styret bruker legelønn som utgangspunkt for lederlønn.",
+   "value": 1890922,
+   "source": "Helse Sør-Øst RHF, styresak 106-2025",
+   "url": "https://www.helse-sorost.no/4a6885/siteassets/documents/styret/styremoter/2025/09/106-2025-lonnsregulering-for-administrerende-direktor-i-2025.pdf"
+  }
+ },
+ "efficiency": {
+  "text": "Regjeringen har satt et effektiviseringskrav på totalt 300 millioner kroner i forvaltningen av helse- og omsorgstjenestene, som skal flyttes til pasienter, brukere og innbyggere.",
+  "url": "https://stortinget.no/globalassets/pdf/dokumentserien/2025-2026/dokument-15-7-202526.pdf"
+ }
+}

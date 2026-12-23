@@ -2,14 +2,14 @@ import type { SiteData } from '../data';
 import { longDate } from '../format';
 
 export function Sources({ data }: { data: SiteData }) {
-  const metas = [data.sectors, data.population, data.occupations, data.agencies, data.municipal, data.salaries, data.cpi].map(
+  const metas = [data.sectors, data.population, data.occupations, data.agencies, data.municipal, data.salaries, data.cpi, data.healthStaff].map(
     (d) => d.meta,
   );
   return (
     <section id="kilder" className="section sources">
       <h2>Kilder og metode</h2>
       <p>
-        Tallene hentes automatisk fra åpne data og lagres som statiske JSON-filer. Unntaket er lederlønnssystemet, der vi har skrevet av tallene fra regjeringen.no for hånd. Ingenting er anslått av oss, bortsett
+        Tallene hentes automatisk fra åpne data og lagres som statiske JSON-filer. Unntakene er lederlønnssystemet og helseforetakenes direktørtall og lederlønn, der vi har skrevet av tallene fra regjeringen.no, Stortinget og styredokumenter for hånd. Ingenting er anslått av oss, bortsett
         fra der det står.
       </p>
       <ul>
@@ -33,6 +33,25 @@ export function Sources({ data }: { data: SiteData }) {
             Statens lederlønnssystem
           </a>
           : {data.sls.meta.note} Hver årgang lenker til sin egen side i tabellen under «Lederne».
+        </li>
+        <li>
+          Stortinget, skriftlige spørsmål til helse- og omsorgsministeren:{' '}
+          <a href={data.healthLeaders.directors.url} target="_blank" rel="noreferrer">
+            {data.healthLeaders.directors.question}
+          </a>
+          ,{' '}
+          <a href={data.healthLeaders.comms.url} target="_blank" rel="noreferrer">
+            {data.healthLeaders.comms.question}
+          </a>{' '}
+          og{' '}
+          <a href={data.healthLeaders.admin.url} target="_blank" rel="noreferrer">
+            {data.healthLeaders.admin.question}
+          </a>
+          . Direktørlønn fra{' '}
+          <a href={data.healthLeaders.ceo.url} target="_blank" rel="noreferrer">
+            {data.healthLeaders.ceo.source}
+          </a>
+          . Skrevet av for hånd.
         </li>
         <li>
           {data.lovdata.history.source}: historiske tall i regeltårnet. {data.lovdata.history.note}{' '}

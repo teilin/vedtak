@@ -81,7 +81,7 @@ export function Occupations({ data }: { data: SiteData }) {
   return (
     <section id="yrker" className="section">
       <SectionHead
-        no="4/6"
+        no="4/7"
         title="Hvem er det egentlig som jobber i staten?"
         kicker={`Endring i antall ansatte per yrke i staten, ${y0}–${y1}. De åtte yrkene som vokste mest, og de fem som krympet mest.`}
       />

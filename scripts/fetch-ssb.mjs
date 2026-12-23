@@ -192,4 +192,35 @@ const SALARY_OCCUPATIONS = ['0-9', '1', '1112', '1120', '1211', '1219', '1222', 
   await save('cpi.json', { meta: meta(js, { note: 'Konsumprisindeks, årsgjennomsnitt (2025 = 100).' }), years, values });
 }
 
+// 8. FTEs in specialist health care (the health trusts) by occupation, whole country and health regions.
+//    2015+ only: the occupation grouping is not comparable before that ("Annet" shrinks sharply).
+{
+  const years = Array.from({ length: 11 }, (_, i) => String(2015 + i));
+  const js = await query('13953', {
+    HelseReg: ['H00', 'H03', 'H04', 'H05', 'H12'],
+    HelseTjenomr: ['TOT'],
+    Yrke: ['*'],
+    ContentsCode: ['Arsverk'],
+    Tid: years,
+  });
+  const out = {};
+  for (const r of rows(js)) {
+    const key = `${r.HelseReg}|${r.Yrke}`;
+    (out[key] ??= {
+      region: r.HelseReg,
+      regionLabel: label(js, 'HelseReg', r.HelseReg),
+      code: r.Yrke,
+      label: label(js, 'Yrke', r.Yrke).trim(),
+      values: {},
+    }).values[r.Tid] = r.value;
+  }
+  await save('health-staff.json', {
+    meta: meta(js, {
+      note: 'Avtalte årsverk i spesialisthelsetjenesten etter yrke. Sykehusapotekene er med fra og med siste publisering.',
+    }),
+    years,
+    series: Object.values(out),
+  });
+}
+
 console.log('SSB data done.');
